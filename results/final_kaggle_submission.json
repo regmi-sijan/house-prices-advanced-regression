@@ -1,0 +1,14 @@
+{
+  "notebook_url": "https://www.kaggle.com/code/sijanregmi/house-prices-e3-kernel-and-catboost-ensemble",
+  "script_version_id": 378841536,
+  "submission_file": "submission.csv",
+  "submission_status": "Complete",
+  "leaderboard_score": 0.11723,
+  "observed_rank": 347,
+  "observed_teams": 4615,
+  "E2_score": 0.11791,
+  "E2_previous_observed_rank": 383,
+  "score_reduction": 0.00068,
+  "score_reduction_pct": 0.5767110508014588,
+  "note": "Rank and team count are point-in-time observations; E2 rank was observed earlier."
+}

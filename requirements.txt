@@ -1,0 +1,14 @@
+# Model versions observed in the final Kaggle run (Python 3.13).
+scikit-learn==1.6.1
+xgboost==3.4.1
+lightgbm==4.6.0
+catboost==1.2.10
+# Supporting packages: exact Kaggle versions were not recorded.
+numpy
+pandas
+scipy
+matplotlib
+ipython
+nbformat
+nbclient
+ipykernel

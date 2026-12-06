@@ -1,0 +1,20 @@
+# Competition inputs and generated outputs
+data/*
+!data/.gitkeep
+outputs/
+*.csv
+!results/experiment_history.csv
+*.zip
+# Python and notebook state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# Credentials and machine files
+.env
+.env.*
+!.env.example
+kaggle.json
+access_token
+.DS_Store

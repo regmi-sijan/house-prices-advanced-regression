@@ -1,0 +1,27 @@
+{
+  "notebook_url": "https://www.kaggle.com/code/sijanregmi/house-prices-e3-kernel-and-catboost-ensemble",
+  "script_version_id": 378841536,
+  "status": "successful",
+  "runtime_seconds": 404.0,
+  "E2_control_log_RMSE": 0.12517650119017834,
+  "E3_selected_log_RMSE": 0.12053409445782172,
+  "improvement_pct": 3.708688682154088,
+  "folds_beating_E2": 4,
+  "selected_model": "E3_Blend_Diverse",
+  "component_weights": {
+    "E2_Ensemble": 0.3333333333333333,
+    "E3_SVR_Average": 0.3333333333333333,
+    "E3_CatBoost_D4": 0.3333333333333333
+  },
+  "train_rows": 1460,
+  "test_rows": 1459,
+  "fold_sha256": "839303b5ca3272eec75083c18c8a11a44db95f64a797d8e17b52a47e4c0dbcec",
+  "versions": {
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.10"
+  },
+  "leaderboard_submitted": false,
+  "note": "Kaggle results differ slightly from local run; use this record for the verified Kaggle comparison."
+}

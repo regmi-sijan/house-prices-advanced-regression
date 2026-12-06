@@ -1,0 +1,4 @@
+experiment,validation_log_RMSE,leaderboard_score,observed_rank,observed_teams,method
+E1,0.1328276984071257,0.13217,2533,4634,GradientBoosting baseline
+E2,0.12517650119017834,0.11791,383,4635,"Equal log blend: RidgeCV, ElasticNet, XGBoost, LightGBM"
+E3 FINAL,0.12053409445782172,0.11723,347,4615,"Equal log blend: E2 ensemble, three-SVR average, CatBoost D4"
